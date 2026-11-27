@@ -13,8 +13,32 @@ Up to three pixel-art cats that live on your macOS desktop. The app sits in the 
 2. Open the `.dmg` file.
 3. Drag `DesktopPet` onto `Applications`. The app cannot update itself when you run it from the disk image.
 4. Eject the disk image.
-5. Open the app from Applications. macOS blocks it the first time, because the app is not notarized.
-6. Open System Settings > Privacy & Security and select **Open Anyway**.
+5. Open the app from Applications.
+
+## First open
+
+macOS blocks the app the first time. The message says that Apple could not verify that "DesktopPet" is free of malware. The reason: the app is not notarized by Apple.
+
+Close the warning. Do not move the app to the Trash. Then use **one** of these two ways. You do this once.
+
+**Way A: System Settings**
+
+1. Open System Settings > Privacy & Security.
+2. Scroll down and select **Open Anyway**.
+3. Confirm that you want to open the app.
+
+**Way B: Terminal**
+
+1. Open Terminal.
+2. Run this command:
+
+   ```bash
+   xattr -dr com.apple.quarantine "/Applications/DesktopPet.app"
+   ```
+
+3. Open the app again.
+
+Use these steps only if you downloaded the app from this page. Way B skips Apple's first-open check for this app.
 
 ## Use
 
