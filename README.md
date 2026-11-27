@@ -9,11 +9,12 @@ Up to three pixel-art cats that live on your macOS desktop. The app sits in the 
 
 ## Install
 
-1. Download the `.zip` file from the [latest release](https://github.com/Bajara-it/desktop-pets-releases/releases/latest).
-2. Unzip it.
-3. Move `DesktopPet.app` to Applications, or to another folder that you can change. The app cannot update itself in a folder that you cannot change.
-4. Open the app. macOS blocks it the first time, because the app is not notarized.
-5. Open System Settings > Privacy & Security and select **Open Anyway**.
+1. Download the `.dmg` file from the [latest release](https://github.com/Bajara-it/desktop-pets-releases/releases/latest). The app uses the `.zip` file and `update.json` for updates.
+2. Open the `.dmg` file.
+3. Drag `DesktopPet` onto `Applications`. The app cannot update itself when you run it from the disk image.
+4. Eject the disk image.
+5. Open the app from Applications. macOS blocks it the first time, because the app is not notarized.
+6. Open System Settings > Privacy & Security and select **Open Anyway**.
 
 ## Use
 
